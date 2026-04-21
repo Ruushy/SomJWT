@@ -1,11 +1,11 @@
 # 🔐 SomJWT Academy
 
-> **JWT + Authentication Bypass — Platform-ka ugu horeeysa Soomaaliya**
+> **JWT + Authentication Bypass**
 > 15 Room · 15 Lab · Purple Dark Theme · Somali buuxa
 
 ---
 
-## 👨‍💻 Abuuraha
+## 
 
 | | |
 |---|---|
